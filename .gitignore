@@ -3,7 +3,7 @@ target/
 build/
 out/
 bin/
-*.jar
+# *.jar           # Comment out to allow dependency jars in lib/
 *.war
 *.ear
 *.zip
@@ -20,7 +20,8 @@ bin/
 .vscode/
 
 # Dependency directories (we'll include lib/ but not download scripts)
-# lib/          # We'll keep this to show we have dependencies
+# lib/*.jar     # We'll keep dependencies to show we have them
+!lib/          # Include lib directory
 
 # OS generated files
 .DS_Store
