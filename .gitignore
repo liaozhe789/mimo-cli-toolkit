@@ -1,0 +1,71 @@
+# Build output
+target/
+build/
+out/
+bin/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.vscode/
+
+# Dependency directories (we'll include lib/ but not download scripts)
+# lib/          # We'll keep this to show we have dependencies
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Compiled class files
+*.class
+
+# Test files
+test-input.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Config files with secrets
+mimo-cli.properties
+*.env
+.env.local
+
+# Windows specific
+desktop.ini
+
+# Project specific
+${project.build.directory}/
+compile-now.bat
+compile-simple.bat
+compile-with-all-deps.bat
+complete-deps.bat
+# demo.bat                    # Keep this for demonstration
+demo.sh
+download-deps.bat
+fix-compile.bat
+fix-deps.bat
+quick-compile.bat
+simple-test.bat
+simple-version.bat
+test-java.bat
+SimplifiedMain.java

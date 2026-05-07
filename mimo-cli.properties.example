@@ -1,0 +1,33 @@
+# MiMo CLI Configuration File
+# Copy this file to mimo-cli.properties and edit as needed
+
+# API Configuration
+api.url=https://api.mimo.ai/v1/chat/completions
+# api.key=your_api_key_here  # Uncomment and set your API key
+
+# Model Settings
+model.default=v2.5
+max.tokens.default=500
+temperature.default=0.7
+top.p.default=0.95
+frequency.penalty.default=0.0
+presence.penalty.default=0.0
+
+# Connection Settings
+timeout.seconds=30
+retry.count=3
+retry.delay.ms=1000
+
+# Logging
+log.level=INFO
+debug.mode=false
+
+# Output Settings
+output.format=text
+# output.format=json  # Alternative: JSON format
+
+# Proxy Settings (if needed)
+# proxy.host=
+# proxy.port=
+# proxy.username=
+# proxy.password=
